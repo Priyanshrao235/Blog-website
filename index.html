@@ -1,0 +1,93 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Priyansh Blog Website</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">PriyanshBlog</h1>
+
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#blogs">Blogs</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+      <h2>Welcome to My Blog Website</h2>
+      <p>Sharing Ideas, Stories & Creativity</p>
+      <button id="exploreBtn">Explore Blogs</button>
+    </div>
+  </header>
+
+  <!-- Blog Section -->
+  <section class="blogs" id="blogs">
+
+    <div class="blog-card">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="">
+      <div class="blog-content">
+        <h3>Web Development</h3>
+        <p>Learn HTML, CSS and JavaScript with amazing projects.</p>
+        <button class="read-btn">Read More</button>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3" alt="">
+      <div class="blog-content">
+        <h3>Technology Trends</h3>
+        <p>Explore the latest trends in AI, apps and modern technology.</p>
+        <button class="read-btn">Read More</button>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="">
+      <div class="blog-content">
+        <h3>Travel Stories</h3>
+        <p>Beautiful journeys and experiences from around the world.</p>
+        <button class="read-btn">Read More</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+      Hi, I am Priyansh. This is my mini project blog website made using HTML, CSS and JavaScript.
+      Here I share blogs related to technology, coding and lifestyle.
+    </p>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Write your message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Priyansh Blog Website | Mini Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
